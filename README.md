@@ -2,7 +2,7 @@
 
 CyberPath-Web is a frontend engineering project simulating a cybersecurity career and learning platform. The application models a realistic user journey through a Security Analyst role, including professional profiling, job specification, course exploration, and a mock application workflow.
 
-This project was developed as part of Unit 6 coursework, with emphasis on structured frontend architecture, user experience flow, and client-side interaction design.
+This project focuses on structured frontend architecture, user experience flow, and client-side interaction design, demonstrating core web engineering fudamentals using standard HTML, CSS and JavaScript.
 
 Rather than focusing solely on visual presentation, the project prioritises logical page composition, navigation consistency, and interaction clarity, reflecting real-world web application fundamentals.
 
