@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "selenium-webdriver": "^4.0.0",
+    "chromedriver": "^92.0.0",
+    "geckodriver": "^1.22.4",
+    "safaridriver": "^1.2.0",
+    "edgedriver": "^96.0.0"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}

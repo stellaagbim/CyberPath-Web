@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Specification</title>
+    <link href="style.css" rel="stylesheet" type="text/css"/>
+   
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <a href="index.html"><img src="Logo_of_National_Cyber_Security_Centre_Ireland.jpeg" alt="NCSC Logo" class="logo"></a>
+            <nav class="navbar">
+                <a href="profile.html" class="nav-item">Security analyst profile</a>
+                
+                
+            </nav>
+        </header>
+        <main class="main-content">
+            <h1>Job Specification</h1>
+            <div class="job-container">
+                <div class="job-card" ondblclick="expandCard(this)">
+                    <button class="apply-btn" onclick="location.href='application.html'">Apply</button>
+                    <h2>Intelligence Data Analyst</h2>
+                    <h3>Description:</h3>
+                    <p>Analyze data to extract actionable intelligence, produce reports, and support decision-making.</p>
+                    <h3>Requirements and qualifications:</h3>
+                    <p>Degree in Data Science, experience with data analysis tools, strong analytical skills.</p>
+                </div>
+                <div class="job-card" ondblclick="expandCard(this)">
+                    <button class="apply-btn" onclick="location.href='application.html'">Apply</button>
+                    <h2>Software Engineer</h2>
+                    <h3>Description:</h3>
+                    <p>Design, develop, and maintain software applications, ensuring their functionality and performance.</p>
+                    <h3>Requirements and qualifications:</h3>
+                    <p>Degree in Computer Science, proficiency in programming languages, problem-solving skills.</p>
+                </div>
+                <div class="job-card" ondblclick="expandCard(this)">
+                    <button class="apply-btn" onclick="location.href='application.html'">Apply</button>
+                    <h2>Cyber Security Consultant</h2>
+                    <h3>Description:</h3>
+                    <p>Provide expert advice on cyber security, conduct security assessments, and implement security solutions.</p>
+                    <h3>Requirements and qualifications:</h3>
+                    <p>Degree in Cyber Security, knowledge of security frameworks, strong communication skills.</p>
+                </div>
+            </div>
+        </main>
+        <footer class="footer">
+            <div class="contact-wrapper">
+                <img src="messages-icon.png" alt="Message Icon" class="contact-icon">
+                <a href="contact.html" class="contact-us">Contact us</a>
+            </div>
+        </footer>
+    </div>
+    <script>
+        function expandCard(card) {
+            if (card.style.width === "30%") {
+                card.style.width = "100%";
+            } else {
+                card.style.width = "30%";
+            }
+        }
+    </script>
+</body>
+</html>

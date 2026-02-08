@@ -1,0 +1,22 @@
+{
+  "name": "cross-platform-test",
+  "version": "1.0.0",
+  "description": "Cross-platform testing with Selenium WebDriver and BrowserStack",
+  "main": "cross-platform-test.js",
+  "scripts": {
+    "test": "node cross-platform-test.js"
+  },
+  "dependencies": {
+    "browserstack-local": "^1.5.5",
+    "http-server": "^14.1.1",
+    "selenium-webdriver": "^4.21.0"
+  },
+  "devDependencies": {
+    "jest": "^27.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  },
+  "author": "",
+  "license": "ISC"
+}

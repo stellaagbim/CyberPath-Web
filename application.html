@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Application Form</title>
+    <link href="style.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <a href="index.html"><img src="Logo_of_National_Cyber_Security_Centre_Ireland.jpeg" alt="NCSC Logo" class="logo"></a>
+        </header>
+        <main class="main-content">
+            <div class="form-container">
+                <h2>Online Application Form</h2>
+                <form id="applicationForm" action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">
+                            <img src="user-name-11.png" alt="Name Icon" class="icon"> Name
+                        </label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">
+                            <img src="46951.png" alt="Email Icon" class="icon"> Email
+                        </label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">
+                            <img src="104-512.webp" alt="Password Icon" class="icon"> Password
+                        </label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="education">
+                            <img src="educationIcon.png" alt="Education Icon" class="icon"> Education
+                        </label>
+                        <input type="text" id="education" name="education" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="experience">
+                            <img src="expIcon.jpg" alt="Experience Icon" class="icon"> Experience
+                        </label>
+                        <input type="text" id="experience" name="experience" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="resume">Resume upload</label>
+                        <input type="file" id="resume" name="resume" required>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+        <footer class="footer">
+            <div class="contact-wrapper">
+                <img src="messages-icon.png" alt="Message Icon" class="contact-icon">
+                <a href="contact.html" class="contact-us">Contact us</a>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
